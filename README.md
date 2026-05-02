@@ -3,7 +3,7 @@
 ## Developer Information
 * **Developer:** Gideon Mwiti (CEO, Sericsoft Innovations Ltd)
 * **Company Website:** [sericsoft.com](https://sericsoft.com)
-* **Institution:** Kisii University – Applied Computer Science
+* **Institution:** Kisii University 
 * **Project Goal:** Automating software development agreements for Sericsoft clients.
 ---
 
